@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sonivestigia Project — Explore sound through science, technology, and art.">
+  <meta name="theme-color" content="#101a28">
+  <title>Sonivestigia Project</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+  <input class="language-input" type="radio" name="language" id="lang-en" checked>
+  <input class="language-input" type="radio" name="language" id="lang-ja">
+  <div class="site">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Sonivestigia Project">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span>SONIVESTIGIA</span>
+      </a>
+      <div class="language" role="group" aria-label="Language / 言語">
+        <label for="lang-en" lang="en">EN</label>
+        <label for="lang-ja" lang="ja">日本語</label>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="signal" aria-hidden="true">
+          <div class="signal-bars">
+            <i style="--h:12%"></i><i style="--h:20%"></i><i style="--h:31%"></i><i style="--h:17%"></i><i style="--h:43%"></i><i style="--h:60%"></i><i style="--h:38%"></i><i style="--h:77%"></i><i style="--h:95%"></i><i style="--h:58%"></i><i style="--h:29%"></i><i style="--h:15%"></i><i style="--h:35%"></i><i style="--h:51%"></i><i style="--h:70%"></i><i style="--h:39%"></i><i style="--h:19%"></i><i style="--h:33%"></i><i style="--h:76%"></i><i style="--h:100%"></i><i style="--h:82%"></i><i style="--h:49%"></i><i style="--h:25%"></i><i style="--h:41%"></i><i style="--h:64%"></i><i style="--h:84%"></i><i style="--h:57%"></i><i style="--h:30%"></i><i style="--h:17%"></i><i style="--h:35%"></i><i style="--h:48%"></i><i style="--h:26%"></i><i style="--h:12%"></i>
+          </div>
+        </div>
+        <h1>Sonivestigia <em>Project</em></h1>
+        <p class="tagline en" lang="en">Exploring sound through science, technology, and art.</p>
+        <p class="tagline ja" lang="ja">科学・技術・芸術を通して、音を探究する。</p>
+        <p class="intro en" lang="en">From acoustic measurements to artistic expression — four connected projects, born from the desire to turn a voice into a painting.</p>
+        <p class="intro ja" lang="ja">歌声を絵にしたいという発想から生まれた、音響解析と芸術表現をつなぐ4つのプロジェクト。</p>
+      </section>
+      <section class="projects" aria-label="Projects / プロジェクト">
+        <article class="project">
+          <div class="card-top">
+            <span class="category en" lang="en">Python library</span><span class="category ja" lang="ja">Pythonライブラリ</span>
+            <span class="status"><span class="en" lang="en">Released</span><span class="ja" lang="ja">公開済み</span></span>
+          </div>
+          <h2>Sonivestigia</h2>
+          <p class="en" lang="en">A deterministic acoustic analysis engine for Python. Core, Mono and Omnia measure sound over time, from a dominant voice to complex audio mixtures.</p>
+          <p class="ja" lang="ja">Pythonの決定論的音響解析エンジン。Core・Mono・Omniaで、単一の卓越した声から複数の音が重なる音響信号まで、時間変化を定量化します。</p>
+          <div class="links">
+            <a class="primary" target="_blank" rel="noopener noreferrer" href="https://pypi.org/project/sonivestigia/">PyPI <span aria-hidden="true">↗</span></a>
+            <a class="secondary" target="_blank" rel="noopener noreferrer" href="https://github.com/sai8951/sonivestigia">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="card-top">
+            <span class="category en" lang="en">Analysis workbench</span><span class="category ja" lang="ja">音響解析ワークベンチ</span>
+            <span class="status prototype"><span class="en" lang="en">Prototype</span><span class="ja" lang="ja">試作版</span></span>
+          </div>
+          <h2>Sonivestigia Analysis</h2>
+          <p class="en" lang="en">An interactive workbench for acoustic feature inspection and algorithm validation, with synchronized playback and visualizations on a shared timeline.</p>
+          <p class="ja" lang="ja">音響特徴量の観察とアルゴリズムの検証のためのインタラクティブな解析環境。音声再生と複数の可視化を共通の時間軸で同期します。</p>
+          <div class="links">
+            <a class="primary" target="_blank" rel="noopener noreferrer" href="https://sai8951.github.io/sonivestigia-analysis/"><span class="en" lang="en">Open prototype</span><span class="ja" lang="ja">試作版を開く</span> <span aria-hidden="true">↗</span></a>
+            <a class="secondary" target="_blank" rel="noopener noreferrer" href="https://github.com/sai8951/sonivestigia-analysis">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project art">
+          <div class="card-top">
+            <span class="category en" lang="en">Voice &amp; art</span><span class="category ja" lang="ja">歌声と芸術</span>
+            <span class="status"><span class="en" lang="en">Available</span><span class="ja" lang="ja">公開済み</span></span>
+          </div>
+          <h2>Vox Picta</h2>
+          <p class="en" lang="en">Turn your voice into art. Translate the pitch, dynamics and timbre of a vocal performance into Japanese painting-inspired brushstrokes, powered by Sonivestigia Mono.</p>
+          <p class="ja" lang="ja">歌声を、絵に。Sonivestigia Monoで歌声の音高・強弱・音色を解析し、日本画の表現に着想を得た筆跡へと変換します。</p>
+          <div class="links">
+            <a class="primary" target="_blank" rel="noopener noreferrer" href="https://sai8951.github.io/vox-picta/"><span class="en" lang="en">Open app</span><span class="ja" lang="ja">アプリを開く</span> <span aria-hidden="true">↗</span></a>
+            <a class="secondary" target="_blank" rel="noopener noreferrer" href="https://github.com/sai8951/vox-picta">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="project art">
+          <div class="card-top">
+            <span class="category en" lang="en">Sound &amp; art</span><span class="category ja" lang="ja">音と芸術</span>
+            <span class="status prototype"><span class="en" lang="en">In development</span><span class="ja" lang="ja">開発中</span></span>
+          </div>
+          <h2>Sonus Pictus</h2>
+          <p class="en" lang="en">An experiment in painting with sound beyond the human voice. Powered by Sonivestigia Omnia; artistic mapping for non-silent audio is still in development.</p>
+          <p class="ja" lang="ja">人の声に限らず、多様な音を絵画表現へとつなぐ実験。Sonivestigia Omniaを搭載し、無音以外の描画処理を開発中です。</p>
+          <div class="links">
+            <a class="primary" target="_blank" rel="noopener noreferrer" href="https://github.com/sai8951/sonus-pictus"><span class="en" lang="en">View project</span><span class="ja" lang="ja">プロジェクトを見る</span> <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <p><span class="en" lang="en">Created by</span><span class="ja" lang="ja">制作者：</span> <a target="_blank" rel="noopener noreferrer" href="https://github.com/sai8951">Sayaka Iwano</a></p>
+      <a target="_blank" rel="noopener noreferrer" href="https://github.com/sai8951">GitHub / sai8951 <span aria-hidden="true">↗</span></a>
+    </footer>
+  </div>
+</body>
+</html>
